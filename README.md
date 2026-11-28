@@ -68,6 +68,5 @@ Encrypted-Network-Traffic-Classification-ET-BERT/
 │   ├── 01-encrypted-network-traffic-classification.ipynb
 │   ├── 02-encrypted-network-traffic-classification-darknet.ipynb
 │   └── 03-encrypted-network-traffic-classification-darknet-2.ipynb
-├── .gitignore
 ├── requirements.txt
 └── README.md
